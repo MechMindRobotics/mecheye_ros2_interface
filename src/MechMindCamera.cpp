@@ -11,8 +11,8 @@
 
 namespace {
 
-sensor_msgs::msg::PointField createPointField(std::string name, uint32_t offset, uint8_t datatype,
-                                              uint32_t count)
+sensor_msgs::msg::PointField createPointField(const std::string& name, uint32_t offset,
+                                              uint8_t datatype, uint32_t count)
 {
     sensor_msgs::msg::PointField point_field;
     point_field.name = name;
